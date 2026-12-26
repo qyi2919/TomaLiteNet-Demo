@@ -1,3 +1,493 @@
+/* Compatibility for previously cached markup. The live document carries its own styles.
+   The two former stylesheet URLs reach the same file on GitHub Pages. */
+@supports selector(:has(*)) {
+/* Four-photo gallery */
+:where(html:where(:has(> head > link[href="gallery.css"]))) *{box-sizing:border-box}
+:root:where(:has(> head > link[href="gallery.css"])){
+ --ink:#162f27;--quiet:#62766e;--accent:#007955;--tint:#e8f7ef;
+ --hair:#e6eee9;--edge:#dce6e0;--red:#f84940;--green:#17ac67;--orange:#f49216;
+ --pad:22px;--gap:22px;
+ font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+ color:var(--ink);background:#f5f8f6;font-variant-numeric:tabular-nums
+}
+:where(html:where(:has(> head > link[href="gallery.css"]))) body,:where(html:where(:has(> head > link[href="gallery.css"]))) figure,:where(html:where(:has(> head > link[href="gallery.css"]))) h1,:where(html:where(:has(> head > link[href="gallery.css"]))) h2,:where(html:where(:has(> head > link[href="gallery.css"]))) p{margin:0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) img{display:block}
+:where(html:where(:has(> head > link[href="gallery.css"]))) button,:where(html:where(:has(> head > link[href="gallery.css"]))) label{cursor:pointer;-webkit-tap-highlight-color:transparent}
+:where(html:where(:has(> head > link[href="gallery.css"]))) button{border:none;background:none;font:inherit;color:inherit;padding:0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) button:focus-visible,:where(html:where(:has(> head > link[href="gallery.css"]))) a:focus-visible,:where(html:where(:has(> head > link[href="gallery.css"]))) label:has(:focus-visible){outline:3px solid #188a72;outline-offset:3px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .sr{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) a{color:var(--accent);text-underline-offset:3px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .ic{display:block;flex-shrink:0;width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .wrap{max-width:1192px;width:calc(100% - 80px);margin:auto}
+:where(html:where(:has(> head > link[href="gallery.css"]))) header{background:white;border-bottom:1px solid var(--edge)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .top,:where(html:where(:has(> head > link[href="gallery.css"]))) .logo,:where(html:where(:has(> head > link[href="gallery.css"]))) .info,:where(html:where(:has(> head > link[href="gallery.css"]))) .line,:where(html:where(:has(> head > link[href="gallery.css"]))) h2,:where(html:where(:has(> head > link[href="gallery.css"]))) .headline,:where(html:where(:has(> head > link[href="gallery.css"]))) .tools,:where(html:where(:has(> head > link[href="gallery.css"]))) .pair,:where(html:where(:has(> head > link[href="gallery.css"]))) .enlarge,:where(html:where(:has(> head > link[href="gallery.css"]))) .status,:where(html:where(:has(> head > link[href="gallery.css"]))) .details,:where(html:where(:has(> head > link[href="gallery.css"]))) .donut,:where(html:where(:has(> head > link[href="gallery.css"]))) figcaption,:where(html:where(:has(> head > link[href="gallery.css"]))) .bottom,:where(html:where(:has(> head > link[href="gallery.css"]))) .toggle,:where(html:where(:has(> head > link[href="gallery.css"]))) footer,:where(html:where(:has(> head > link[href="gallery.css"]))) .metrics span,:where(html:where(:has(> head > link[href="gallery.css"]))) .tile i{display:flex;align-items:center}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .top,:where(html:where(:has(> head > link[href="gallery.css"]))) .line,:where(html:where(:has(> head > link[href="gallery.css"]))) figcaption,:where(html:where(:has(> head > link[href="gallery.css"]))) .bottom,:where(html:where(:has(> head > link[href="gallery.css"]))) .details{justify-content:space-between}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .top{height:73px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .logo{font-size:24px;letter-spacing:-1.15px;font-weight:750;gap:9px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .info{color:#39584b;font-size:14px;font-weight:550;gap:8px;padding:9px 14px;border-radius:10px;border:1px solid var(--edge)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .info .ic{width:18px;height:18px;color:var(--accent)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .info:hover,:where(html:where(:has(> head > link[href="gallery.css"]))) .enlarge:hover{background:#f0f8f3;color:var(--accent)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .headline{margin-top:34px;gap:14px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) h1{font-size:33px;letter-spacing:-1.2px;line-height:1.25}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .badge,:where(html:where(:has(> head > link[href="gallery.css"]))) .status{color:var(--accent);background:var(--tint);padding:5px 11px;line-height:1.25;border-radius:18px;font-size:12px;font-weight:650}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .intro{margin:9px 0 27px;color:var(--quiet)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(374px,1fr);gap:var(--gap);grid-template-areas:"image results" "image samples";grid-template-rows:min-content 1fr}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .block,:where(html:where(:has(> head > link[href="gallery.css"]))) #about{background:white;border:1px solid var(--edge);border-radius:18px;box-shadow:0 2px 9px #17443008}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .line{min-height:62px;border-bottom:1px solid var(--hair);padding:10px var(--pad)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) h2{font-size:18px;letter-spacing:-.45px;gap:10px;font-weight:650}
+:where(html:where(:has(> head > link[href="gallery.css"]))) h2 .ic{color:var(--accent);width:21px;height:21px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .preview{grid-area:image;min-width:0;display:flex;flex-direction:column}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .preview .line{border-bottom:none;min-height:72px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tools{gap:12px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .pair{background:#eff3f1;border:1px solid #edf1ef;border-radius:9px;padding:3px;gap:2px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .pair label{padding:6px 15px;color:#556c61;font-size:13px;font-weight:550;border-radius:6px;line-height:1.35}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .pair label:has(:checked){color:var(--accent);background:white;box-shadow:0 1px 5px #19392b20}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .pair label:hover{color:var(--accent)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .enlarge{width:34px;height:34px;justify-content:center;color:#49655a;border-radius:8px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .enlarge .ic{width:21px;height:21px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .display{padding:0 var(--pad);margin:auto 0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .sample{display:none}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .scene{position:relative;overflow:hidden;border-radius:11px;isolation:isolate;container-type:inline-size}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .scene img{width:100%;height:auto}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .marks{position:absolute;inset:0;pointer-events:none}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .c0{--tone:var(--red);--label:#df352f}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .c1{--tone:var(--green);--label:#008850}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .c2{--tone:var(--orange);--label:#c46700}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .box{position:absolute;border:2px solid var(--tone);box-shadow:0 0 1px #0005}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tag{position:absolute;white-space:nowrap;left:-2px;font-weight:650;background:var(--label);color:white;line-height:1.25;font-size:clamp(11px,1.8cqw,16px);padding:3px 6px;box-shadow:0 1px 2px #0002}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .above .tag{bottom:100%;border-radius:4px 4px 0 0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .inside .tag{top:-2px;border-radius:0 0 4px 0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .below .tag{top:100%;border-radius:0 0 4px 4px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) body:has(#orig:checked) .marks,:where(html:where(:has(> head > link[href="gallery.css"]))) body:not(:has(#scores:checked)) .tag{display:none}
+:where(html:where(:has(> head > link[href="gallery.css"]))) body:has(#orig:checked) .toggle{visibility:hidden}
+:where(html:where(:has(> head > link[href="gallery.css"]))) body:has(#orig:checked) .viewhint{visibility:hidden}
+:where(html:where(:has(> head > link[href="gallery.css"]))) body:has(#orig:checked) .bottom:before{content:"Original photo";font-size:14px;color:var(--quiet);position:absolute}
+:where(html:where(:has(> head > link[href="gallery.css"]))) figcaption,:where(html:where(:has(> head > link[href="gallery.css"]))) .bottom{font-size:13px;color:var(--quiet);gap:7px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) figcaption{padding:16px 0 17px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) figcaption a{display:inline-flex;align-items:center;text-decoration:none;font-weight:550;gap:2px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) figcaption a:hover{text-decoration:underline}
+:where(html:where(:has(> head > link[href="gallery.css"]))) figcaption .ic{width:14px;height:14px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .bottom{margin:0 var(--pad);border-top:1px solid var(--hair);padding:17px 0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .toggle{gap:10px;font-weight:500;color:var(--ink);font-size:14px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .switch{display:block;width:38px;height:22px;background:#9bada6;border-radius:14px;padding:3px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .switch:before{display:block;content:"";height:16px;width:16px;background:white;box-shadow:0 1px 2px #182e2540;border-radius:50%}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .toggle:has(:checked) .switch{background:var(--accent)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .toggle:has(:checked) .switch:before{transform:translateX(16px)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .stats{grid-area:results}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .status{gap:4px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .status .ic{width:15px;height:15px;stroke-width:2.35}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .dataset{padding:0 var(--pad)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .details{gap:7%;padding:22px 0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .donut{width:37%;aspect-ratio:1;border-radius:50%;justify-content:center;flex-shrink:0;background:conic-gradient(var(--red) var(--a),var(--green) var(--a) var(--b),var(--orange) var(--b))}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .donut>div{width:75%;aspect-ratio:1;border-radius:50%;background:white;display:grid;place-content:center;text-align:center;color:var(--quiet);font-size:13px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .donut strong{font-size:34px;letter-spacing:-1px;line-height:1.18;color:var(--ink)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) table{border-collapse:collapse;width:100%;font-size:14px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) th{text-align:left;font-weight:500}
+:where(html:where(:has(> head > link[href="gallery.css"]))) td{text-align:right;font-size:17px;font-weight:600}
+:where(html:where(:has(> head > link[href="gallery.css"]))) td:last-child{color:var(--quiet);font-size:13px;font-weight:400;width:25%}
+:where(html:where(:has(> head > link[href="gallery.css"]))) td,:where(html:where(:has(> head > link[href="gallery.css"]))) th{padding:7px 0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .dot{display:inline-block;width:10px;height:10px;border-radius:100%;background:var(--tone);margin-right:9px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .metrics{padding:18px 0 19px;border-top:1px solid var(--hair);display:grid;grid-template-columns:1fr 1fr}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .metrics>div+div{border-left:1px solid var(--hair);padding-left:22px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .metrics span{font-size:13px;gap:7px;color:var(--quiet)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .metrics .ic{width:17px;height:17px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .metrics b{display:block;font-size:23px;line-height:1.25;letter-spacing:-.6px;margin-top:5px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .metrics small{font-weight:500;font-size:15px;color:#49665b;margin-left:3px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .gallery{grid-area:samples;display:flex;flex-direction:column}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .sub{font-size:13px;color:var(--quiet)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tiles{padding:18px var(--pad) 20px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px;flex:1;grid-template-rows:repeat(2,minmax(89px,1fr))}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile{position:relative;display:block;isolation:isolate;border-radius:10px;background:#204732}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile img,:where(html:where(:has(> head > link[href="gallery.css"]))) .tile:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile:after{content:"";background:linear-gradient(transparent 35%,#041a10bb)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile span{position:absolute;z-index:1;color:white;bottom:9px;left:12px;font-weight:600;font-size:13px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile i{visibility:hidden;position:absolute;right:7px;top:7px;z-index:1;justify-content:center;width:22px;height:22px;border-radius:50%;border:2px solid white;background:var(--accent);color:white}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile i .ic{width:15px;height:15px;stroke-width:3}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile:hover{box-shadow:0 0 0 2px #76b4a0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile:has(:checked){box-shadow:0 0 0 2px white,0 0 0 4px var(--accent)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile:has(:checked) i{visibility:visible}
+:where(html:where(:has(> head > link[href="gallery.css"]))) footer{gap:8px;color:#64796f;justify-content:center;font-size:13px;padding:23px 0 28px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) footer .ic{width:16px;height:16px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) [popover]{margin:auto;inset:0;color:inherit;padding:0;border:none;max-height:93dvh}
+:where(html:where(:has(> head > link[href="gallery.css"]))) [popover]::backdrop{background:#081d16a8}
+:where(html:where(:has(> head > link[href="gallery.css"]))) #about{width:min(490px,92%);box-shadow:0 20px 90px #00170d33}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .expl{padding:var(--pad);line-height:1.6}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .expl p+p{margin-top:14px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .credits{color:var(--quiet);font-size:13px;border-top:1px solid var(--hair);padding-top:14px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) #lightbox{width:min(94vw,129vh,1500px);background:transparent;overflow:visible}
+:where(html:where(:has(> head > link[href="gallery.css"]))) #lightbox:has(.pick2) .pick2{max-width:114vh;margin:auto}
+:where(html:where(:has(> head > link[href="gallery.css"]))) #lightbox .enlarge{background:white;color:var(--ink);position:absolute;top:-14px;right:-10px;border-radius:50%;z-index:2;box-shadow:0 2px 10px #04130e44}
+@container (max-width:540px){
+:where(html:where(:has(> head > link[href="gallery.css"]))) .box{border-width:1.5px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tag{left:-1px;font-size:clamp(9px,2.55cqw,12px);padding:2px 4px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tag span{display:none}
+}
+@media(max-width:1110px){
+:root:where(:has(> head > link[href="gallery.css"])){--gap:16px;--pad:18px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .wrap{width:calc(100% - 48px)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .layout{grid-template-columns:minmax(0,1.72fr) minmax(336px,1fr)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .details{gap:6%;padding:18px 0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .details td,:where(html:where(:has(> head > link[href="gallery.css"]))) .details th{padding:5px 0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .donut strong{font-size:30px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .line{min-height:55px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .metrics{padding:15px 0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tiles{grid-template-rows:repeat(2,minmax(82px,1fr))}
+}
+@media(max-width:900px){
+:where(html:where(:has(> head > link[href="gallery.css"]))) .wrap{max-width:740px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .layout{grid-template-areas:"image image" "samples results";grid-template-columns:1fr 1.08fr;grid-template-rows:auto auto}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tiles{padding:16px;grid-template-rows:repeat(2,minmax(72px,1fr))}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile span{font-size:12px;left:8px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .headline{margin-top:26px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .intro{margin-bottom:22px}
+}
+@media(max-width:740px){
+:root:where(:has(> head > link[href="gallery.css"])){--pad:15px;--gap:14px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .wrap{width:calc(100% - 30px);max-width:600px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .top{height:62px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .logo{font-size:20px;gap:6px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .logo img{width:32px;height:32px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .info{font-size:12px;gap:5px;padding:7px 9px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .info .ic{width:16px;height:16px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) h1{font-size:26px;letter-spacing:-.9px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .headline{gap:9px;margin-top:23px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .intro{font-size:14px;margin:7px 0 19px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .badge,:where(html:where(:has(> head > link[href="gallery.css"]))) .status{font-size:11px;padding:5px 8px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .layout{grid-template-areas:"image" "samples" "results";grid-template-columns:100%}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .block{border-radius:14px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .line,:where(html:where(:has(> head > link[href="gallery.css"]))) .preview .line{min-height:50px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) h2{font-size:16px;gap:6px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) h2 .ic{width:18px;height:18px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tools{gap:6px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .pair label{padding:5px 9px;font-size:12px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .enlarge{width:26px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .enlarge .ic{width:19px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) figcaption,:where(html:where(:has(> head > link[href="gallery.css"]))) .viewhint{font-size:12px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) figcaption{padding:12px 0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .bottom{padding:12px 0}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .toggle{font-size:13px;gap:7px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .gallery .line{border:0;min-height:44px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tiles{grid-template-columns:repeat(4,1fr);gap:10px;grid-template-rows:auto;padding:2px var(--pad) 16px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile{aspect-ratio:1.14;border-radius:8px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile i{right:4px;top:4px;width:18px;height:18px;border-width:1.5px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile span{left:0;bottom:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .tile:after{background:none}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .details{justify-content:center;gap:9%}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .donut{max-width:134px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) table{max-width:228px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) footer{font-size:12px;align-items:flex-start;padding:18px 6px 25px}
+}
+@media(max-width:385px){
+:root:where(:has(> head > link[href="gallery.css"])){--pad:11px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .wrap{width:calc(100% - 22px)}
+:where(html:where(:has(> head > link[href="gallery.css"]))) h1{font-size:23px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .pair label{font-size:11px;padding:5px 7px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .preview h2 .ic,:where(html:where(:has(> head > link[href="gallery.css"]))) .viewhint{display:none}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .metrics span{font-size:12px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .details{gap:6%}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .logo{font-size:18px}
+:where(html:where(:has(> head > link[href="gallery.css"]))) .donut>div{font-size:11px}
+}
+/* Six-photo workspace */
+:root:where(:has(> head > link[href="gallery.css?v=2"])){--ink:#172e26;--muted:#657972;--emerald:#007d57;--mint:#e9f7f0;--line:#e5ede8;--edge:#dbe6df;--gutter:23px;--gap:22px;--red:#f64b42;--green:#1bb069;--orange:#f59317;color:var(--ink);background:#f5f8f6;font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) *{box-sizing:border-box}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) [hidden]{display:none!important}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) body,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h1,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h2,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h3,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) p,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) ol,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) ul,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) dl,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) dd{margin:0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) img,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) canvas{display:block}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) body:has(dialog[open]){overflow:hidden}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) button,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) a,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) select,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) input{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent;cursor:pointer}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) button,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) select,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) input{border:0;border-radius:0;background:none;padding:0;margin:0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) button:disabled{cursor:default}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) a{text-decoration:none}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) :focus-visible{outline:3px solid #199c77;outline-offset:3px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .sprites{position:absolute}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .ic{display:block;width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .wrap{max-width:1192px;width:calc(100% - 108px);margin-inline:auto}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) header{background:white;border-bottom:1px solid var(--edge)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .mast{height:74px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .brand,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav a,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .assist,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .assist span,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .button,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .text,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .icon,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .tools,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .pair,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .badge,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h2,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption>*,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics span,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) footer,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .actions,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .flow,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .select,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .setting,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .range label,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #versions li{display:flex;align-items:center}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .brand{justify-self:start;font-size:24px;font-weight:750;letter-spacing:-1.15px;gap:8px;color:#102d22}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav{height:100%;gap:38px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav a{position:relative;height:100%;color:var(--muted);gap:8px;font-weight:500}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav a:hover,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .text:hover,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .icon:hover,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption a:hover{color:var(--emerald)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav a[aria-current]{color:var(--emerald);font-weight:600}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav a[aria-current]:after{content:"";position:absolute;inset:auto -2px -1px;height:3px;background:currentColor;border-radius:3px 3px 0 0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .assist{justify-self:end;gap:10px;margin-right:-7px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .assist span{gap:9px;color:var(--emerald);font-size:13px;line-height:19px;border-right:1px solid var(--edge);padding-right:18px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .assist span:before{content:"";width:8px;height:8px;border-radius:50%;background:#12ad71;box-shadow:0 0 0 4px var(--mint)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .icon{color:#506860;justify-content:center;width:34px;height:34px;border-radius:8px;flex-shrink:0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .icon:hover{background:#edf6f1}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .button{display:inline-flex;gap:10px;background:white;font-weight:640;letter-spacing:-.25px;justify-content:center;border:1px solid #d4e2da;min-height:45px;padding:0 20px;border-radius:10px;box-shadow:0 2px 5px #16382906;white-space:nowrap}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .button:hover:not(:disabled){border-color:#8bc5b1;color:var(--emerald);background:#f9fffc}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .button.primary{color:white;background:var(--emerald);border-color:var(--emerald);box-shadow:0 3px 6px #00452c12}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .button.primary:hover{color:white;background:#006948;border-color:#006948}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .button:disabled{opacity:.56}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .lead,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .line{display:flex;align-items:center;justify-content:space-between;gap:12px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .lead{padding:36px 0 27px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h1{font-size:32px;line-height:1.27;letter-spacing:-1.3px;font-weight:720}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .lead p{margin-top:9px;color:var(--muted)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .exporter{position:relative;flex-shrink:0;z-index:3}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #download .ic:last-child{width:15px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #formats{position:absolute;top:calc(100% + 8px);right:0;padding:6px;border-radius:13px;background:white;box-shadow:0 12px 34px #0d40261a;border:1px solid var(--edge);width:246px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #formats button{display:flex;align-items:center;width:100%;padding:11px 10px;font-size:14px;gap:10px;font-weight:510;border-radius:7px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #formats .ic{width:17px;color:var(--emerald)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #formats small{margin-left:auto;font-size:11px;color:var(--muted);font-weight:600}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #formats button:hover{background:var(--mint)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .layout{display:grid;gap:var(--gap);grid-template-columns:minmax(0,1.69fr) minmax(366px,1fr);grid-template-areas:"preview results" "preview settings";grid-template-rows:auto auto}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .card,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .panel{min-width:0;background:white;border:1px solid var(--edge);border-radius:18px;box-shadow:0 2px 10px #0b452408}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .line{min-height:62px;padding:10px var(--gutter);border-bottom:1px solid var(--line)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h2{font-size:18px;letter-spacing:-.45px;gap:10px;line-height:1.3;font-weight:640}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h2 .ic{color:var(--emerald);width:21px;height:21px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h3{font-size:16px;font-weight:600;letter-spacing:-.26px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .preview{grid-area:preview;display:flex;flex-direction:column}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .preview .line{border:0;min-height:71px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .tools{gap:5px;margin-right:-6px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .pair{gap:1px;position:relative;margin-right:23px;padding:4px;background:#eff3f1;border-radius:9px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .pair:after{content:"";position:absolute;left:calc(100% + 15px);width:1px;height:18px;background:var(--edge)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .pair button{padding:5px 14px;border-radius:6px;font-size:13px;font-weight:500;color:var(--muted)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .pair button[aria-pressed=true]{font-weight:610;background:white;color:var(--emerald);box-shadow:0 1px 5px #19392b20}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .pair button:hover{color:var(--emerald)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .view{display:grid;margin:auto var(--gutter);grid-template-columns:minmax(0,1fr) 12%;gap:18px;align-items:stretch}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #frame{display:grid;place-items:center;width:100%;min-width:0;align-self:center;position:relative;cursor:zoom-in;aspect-ratio:4/3;overflow:hidden;border-radius:11px;background:#eff3f0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #frame.tall{aspect-ratio:1}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #frame canvas{position:absolute;inset:0;margin:auto;max-width:100%;max-height:100%;width:auto;height:auto}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .samples{display:grid;grid-template-rows:auto 1fr;gap:11px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .samples h3{font-size:13px;color:var(--muted);font-weight:600;text-align:center}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail{display:grid;grid-template-rows:repeat(6,minmax(0,1fr));gap:10px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail button,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .thumb{position:relative;display:block;min-width:0;border-radius:9px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail img,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .thumb img{display:block;height:100%;width:100%;position:absolute;inset:0;border-radius:inherit;object-fit:cover}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail button[aria-pressed=true]{box-shadow:0 0 0 2px white,0 0 0 3.5px var(--emerald)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail button:hover{outline:2px solid #5ba98f;outline-offset:2px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail i{display:none;position:absolute;bottom:5px;right:5px;place-items:center;width:19px;height:19px;background:var(--emerald);color:white;border-radius:50%;border:1.6px solid white}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail .ic{width:14px;height:14px;stroke-width:2.8}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail button[aria-pressed=true] i{display:grid}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption{margin:0 var(--gutter);padding:18px 0;color:var(--muted);font-size:13px;gap:12px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption>*{gap:7px;line-height:16px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption .ic{height:16px;width:16px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption>span:first-child{color:#4a665b}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #dimensions{border-left:1px solid var(--edge);padding-left:12px;white-space:nowrap}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption a{margin-left:auto;gap:3px;min-width:0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption a span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption a:hover{text-decoration:underline;text-underline-offset:3px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .results{grid-area:results;display:flex;flex-direction:column}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .badge{border-radius:18px;padding:5px 10px;gap:5px;background:var(--mint);color:var(--emerald);font-size:12px;font-weight:600;line-height:1.3}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .badge .ic{width:14px;height:14px;stroke-width:2.4}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .body{margin:0 var(--gutter);display:flex;flex-direction:column;flex:auto}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .summary{display:flex;align-items:center;gap:8%;padding:20px 0;flex:auto}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .ring{width:38%;flex-shrink:0;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--red) var(--ripe),var(--green) var(--ripe) var(--fresh),var(--orange) var(--fresh))}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .ring.blank{background:var(--line)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .ring>div{width:74%;aspect-ratio:1;border-radius:50%;background:white;display:grid;place-content:center;text-align:center;gap:2px;color:var(--muted);font-size:13px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #total{font-size:36px;font-weight:660;letter-spacing:-1.1px;color:var(--ink);line-height:1.13}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) table{border-collapse:collapse;width:100%;font-size:14px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) th,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) td{padding:8px 0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) th{text-align:left;font-weight:470}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) th:before{content:"";display:inline-block;width:10px;height:10px;border-radius:100%;vertical-align:1px;margin-right:9px;background:var(--red)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) tr:nth-child(2) th:before{background:var(--green)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) tr:nth-child(3) th:before{background:var(--orange)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) td{text-align:right;font-size:17px;font-weight:610}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) td:last-child{font-size:13px;font-weight:400;color:var(--muted);width:26%}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics{display:grid;grid-template-columns:46% 54%;padding:16px 0 17px;border-top:1px solid var(--line)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics>div+div{padding-left:22px;border-left:1px solid var(--line)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics span{gap:7px;font-size:13px;margin-bottom:6px;color:var(--muted)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics .ic{width:17px;height:17px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics strong{font-weight:630;font-size:23px;letter-spacing:-.55px;line-height:1.1}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics small{font-size:14px;color:#476055;font-weight:520}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .settings{grid-area:settings;display:flex;flex-direction:column}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .text{font-size:13px;font-weight:520;gap:5px;color:var(--muted);padding:7px 0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .text .ic{width:16px;height:16px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .settingsBody{display:grid;align-content:space-between;gap:17px;flex:auto;padding:21px var(--gutter) 23px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .range label,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .setting{justify-content:space-between;gap:6px;font-weight:510;font-size:14px;min-height:24px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) output{background:var(--mint);color:var(--emerald);font-weight:580;border-radius:6px;line-height:25px;text-align:center;min-width:51px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #cutoff{width:100%;appearance:none;-webkit-appearance:none;display:block;height:23px;margin:7px 0 -4px;--progress:47.37%;background:linear-gradient(to right,var(--emerald) var(--progress),#e5ece8 var(--progress)) center/100% 6px no-repeat;border-radius:12px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #cutoff::-webkit-slider-thumb{appearance:none;background:var(--emerald);border:3px solid white;width:17px;height:17px;border-radius:50%;box-shadow:0 0 0 1px #a4cabc,0 2px 4px #17412e36}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #cutoff::-moz-range-thumb{background:var(--emerald);border:3px solid white;width:11px;height:11px;border-radius:50%;box-shadow:0 0 0 1px #a4cabc}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .select{position:relative;font-weight:500}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .select .ic{position:absolute;width:17px;color:#567168;pointer-events:none}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .select .ic:first-child{left:12px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .select .ic:last-child{right:10px;width:14px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) select{border:1px solid #d6e4dc;border-radius:9px;appearance:none;padding:8px 34px 8px 38px;font-size:14px;line-height:21px;min-height:39px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) select:hover{border-color:#89bba8}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #scores{appearance:none;-webkit-appearance:none;background:#9cafaa;border-radius:13px;width:39px;height:23px;padding:3px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #scores:checked{background:var(--emerald)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #scores:before{content:"";display:block;width:17px;height:17px;border-radius:50%;background:white;box-shadow:0 1px 2px #1642343b}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #scores:checked:before{transform:translateX(16px)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) footer{justify-content:center;gap:8px;padding:21px 0 25px;color:#6c8077;font-size:12.5px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) footer .ic{width:16px;height:16px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .infoGrid{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;padding-bottom:28px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .prose{padding:var(--gutter);color:var(--muted);font-size:14px;line-height:1.75}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .prose h2,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .prose h3{color:var(--ink)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .prose h2{margin-bottom:20px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .prose h3{margin:20px 0 3px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .prose>:first-child{margin-top:0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .flow{gap:7px;flex-wrap:wrap;margin:24px 0;color:var(--emerald);font-size:13px;font-weight:540}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .flow span{padding:7px 10px;border-radius:8px;background:var(--mint)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .flow .ic{width:14px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #versions{padding:0;margin-top:20px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #versions li{border-top:1px solid var(--line);padding:17px 0;justify-content:space-between;gap:10px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #versions b{color:var(--ink)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #versions .button,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log li .button{min-height:36px;color:var(--ink);padding:4px 16px;font-size:14px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #versions .button{min-width:85px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #versions .button:disabled{opacity:1;background:var(--mint);border-color:var(--mint);color:var(--emerald);font-weight:550}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) dl{display:grid;grid-template-columns:auto 1fr;gap:10px;padding-top:2px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) dd{text-align:right;color:var(--ink);font-weight:620}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log{padding:1px var(--gutter);margin-bottom:25px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log ol{padding:0;list-style:none}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log li{display:grid;grid-template-columns:54px 1fr auto auto;align-items:center;gap:18px;padding:18px 0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log li+li{border-top:1px solid var(--line)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .thumb{width:100%;aspect-ratio:1;overflow:hidden}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log p{color:var(--muted);font-size:13px;margin-top:4px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .empty{text-align:center;padding:52px 12px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .empty h2{margin-top:13px;justify-content:center}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .empty>.ic{color:var(--emerald);width:38px;height:38px;margin:auto}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .empty .button{margin-top:20px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) dialog{inset:0;margin:auto;padding:0;max-width:92vw;max-height:90dvh;color:var(--ink)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) dialog::backdrop{background:#081f17a6}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .panel{width:505px;box-shadow:0 20px 90px #062a1d3d}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .panel .line{position:sticky;top:0;background:white}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .actions{justify-content:flex-end;gap:12px;margin-top:18px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #large{border:0;background:none;overflow:visible}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #large canvas{max-width:92vw;max-height:85dvh;border-radius:12px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #large .close{position:absolute;right:-9px;top:-13px;background:white;border-radius:50%;box-shadow:0 2px 10px #10261e4a;z-index:1}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #notice{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);max-width:92vw;border-radius:12px;padding:12px 20px;color:white;background:#122e24;z-index:5;box-shadow:0 3px 12px #15382d22}
+@media (max-width:1150px){
+:root:where(:has(> head > link[href="gallery.css?v=2"])){--gutter:18px;--gap:18px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .wrap{width:calc(100% - 64px)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .layout{grid-template-columns:minmax(0,1.64fr) minmax(350px,1fr)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav{gap:26px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .line{min-height:54px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .summary{padding:16px 0;gap:6%}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) th,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) td{padding:6px 0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics{padding:14px 0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics>div+div{padding-left:16px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .settingsBody{padding-block:16px 18px;gap:13px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .view{gap:14px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail{gap:8px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .infoGrid{gap:18px}
+}
+@media (max-width:980px){
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .wrap{max-width:780px;width:calc(100% - 48px)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .mast{height:66px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .lead{padding:28px 0 22px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h1{font-size:28px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .brand{font-size:21px;gap:6px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .brand img{width:33px;height:33px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav{gap:20px;font-size:14px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav a{gap:6px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .assist{gap:4px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .assist span{font-size:12px;padding-right:4px;border:none}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .layout{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-areas:"preview preview" "results settings"}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .preview .line{min-height:64px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics span{font-size:12.5px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .infoGrid{grid-template-columns:1fr}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .select select{font-size:13px;padding-right:28px;padding-left:32px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .select .ic:first-child{left:9px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .setting,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .range label{font-size:13.5px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .flow{gap:6px}
+}
+@media (min-width:701px) and (max-width:780px){
+:root:where(:has(> head > link[href="gallery.css?v=2"])){--gutter:15px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .wrap{width:calc(100% - 35px)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics>div+div{padding-left:10px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics span{gap:4px;font-size:12px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .setting{font-size:13px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .select select{font-size:12px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav{gap:16px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .brand{font-size:19px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .summary{gap:5%}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #total{font-size:29px}
+}
+@media(max-width:700px){
+:root:where(:has(> head > link[href="gallery.css?v=2"])){--gutter:16px;--gap:15px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .wrap{width:calc(100% - 32px);max-width:540px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .mast{height:auto;grid-template-columns:1fr auto;grid-template-rows:56px 43px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .brand{font-size:20px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav{grid-area:2/1/3/3;justify-content:space-between;font-size:13.5px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) nav .ic{display:none}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .lead{flex-wrap:wrap;gap:15px;padding:24px 0 16px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h1{font-size:26px;letter-spacing:-1px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .lead p{font-size:13px;line-height:1.6;margin-top:5px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .button{font-size:14px;min-height:42px;padding-inline:15px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .button .ic{width:17px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #workspace .lead{display:grid;grid-template-columns:1fr auto;gap:7px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #workspace .lead>div:first-child{display:contents}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #workspace .lead p{grid-column:1/3;grid-row:2;margin:0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #download{gap:7px;min-height:37px;padding-inline:12px;font-size:13px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #download .ic:last-child{width:13px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"preview" "results" "settings"}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .card{border-radius:15px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .line,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h2{gap:8px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h2{font-size:16px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h2 .ic{width:19px;height:19px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .preview .line{min-height:60px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .preview h2 .ic,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .pair:after{display:none}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .tools{gap:3px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .pair{padding:3px;margin-right:4px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .pair button{padding:5px 9px;font-size:12px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .tools .icon{width:29px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .view{display:flex;flex-direction:column;gap:14px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .samples{display:block}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .samples h3{display:none}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail{grid-template-columns:repeat(6,1fr);grid-template-rows:auto;gap:11px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail button{aspect-ratio:1;border-radius:7px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail i{width:16px;height:16px;right:3px;bottom:3px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail .ic{width:12px;height:12px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #frame,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #frame.tall{border-radius:8px;aspect-ratio:var(--photo-ratio);max-height:65svh}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption{font-size:12px;gap:7px;padding:14px 0;flex-wrap:wrap}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption>*{gap:4px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #dimensions{padding-left:7px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption a{max-width:100%;font-size:11px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption a .ic{width:13px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .badge{font-size:11.5px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .summary{gap:8%;padding:19px 0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .ring{width:40%;max-width:154px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #total{font-size:30px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics{padding:16px 0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics span{font-size:13px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics strong{font-size:21px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .settingsBody{padding-block:18px 20px;gap:17px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .setting,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .range label{font-size:14px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .select select{font-size:14px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) footer{align-items:start;padding-top:18px;font-size:12px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log li{grid-template-columns:50px 1fr auto auto;gap:10px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log li .button{font-size:12px;padding-inline:10px;min-height:34px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log li h3{font-size:14px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log li p{font-size:11.5px;line-height:1.6}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log .remove{width:25px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log .remove .ic{width:16px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .prose{font-size:13px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .prose h3{font-size:15px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #versions .button{min-width:68px;font-size:13px;padding-inline:10px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .infoGrid{gap:15px}
+}
+@media(max-width:400px){
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #dimensions{margin-left:auto;padding:0;border-left:0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption a{width:100%;margin:0}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics span{gap:5px;font-size:12px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics>div+div{padding-left:13px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .caption{row-gap:4px}
+}
+@media(max-width:370px){
+:root:where(:has(> head > link[href="gallery.css?v=2"])){--gutter:11px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .wrap{width:calc(100% - 24px)}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .brand{font-size:18px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .assist span{font-size:11px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .tools .icon{width:26px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .tools{gap:1px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .pair button{font-size:11px;padding:5px 7px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) h1{font-size:22px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #download{padding-inline:9px;gap:4px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #download .ic:last-child{display:none}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) #rail{gap:8px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .setting,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) select,:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .select select{font-size:12.5px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .ring>div{font-size:11px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .log li{gap:6px;grid-template-columns:40px 1fr auto auto}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .summary{gap:5%}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) th:before{margin-right:6px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics span{font-size:11.5px;gap:3px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics>div+div{padding-left:9px}
+:where(html:where(:has(> head > link[href="gallery.css?v=2"]))) .metrics .ic{width:14px}
+}
+ }
+@supports not selector(:has(*)) {
 :root{--ink:#172e26;--muted:#657972;--emerald:#007d57;--mint:#e9f7f0;--line:#e5ede8;--edge:#dbe6df;--gutter:23px;--gap:22px;--red:#f64b42;--green:#1bb069;--orange:#f59317;color:var(--ink);background:#f5f8f6;font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -295,4 +785,5 @@ dialog::backdrop{background:#081f17a6}
  .metrics span{font-size:11.5px;gap:3px}
  .metrics>div+div{padding-left:9px}
  .metrics .ic{width:14px}
+}
 }
